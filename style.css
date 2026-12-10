@@ -1,0 +1,9 @@
+html, body { /* 設定網頁根元素與主體樣式 */
+  margin: 0; /* 清除預設外邊距 */
+  padding: 0; /* 清除預設內邊距 */
+  overflow: hidden; /* 隱藏捲軸確保全螢幕 3D 體驗 */
+} /* 結束 html, body 設定 */
+
+canvas { /* 設定畫布樣式 */
+  display: block; /* 將畫布設為區塊元素消除底部空隙 */
+} /* 結束 canvas 設定 */
